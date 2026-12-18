@@ -3,14 +3,14 @@
 # refuses to start without stateDir.
 - insert:
     - id: dsh-superagent
-      name: '@yven/dsh-superagent'
+      name: dsh-superflow
     # The Feishu Project Source turns work items in the configured nodes into Triggers through the Meego MCP server; it stays
     # quiet until its settings block names a member and the MCP endpoint (or FEISHU_MCP_URL / FEISHU_MCP_TOKEN) is set.
     - id: dsh-superagent-feishu-project
-      name: '@yven/dsh-superagent/feishu-project-watch'
+      name: dsh-superflow/feishu-project-watch
     # Optional Feishu Source; requires configuring a bot CLI after enabling.
     - id: dsh-superagent-feishu
-      name: '@yven/dsh-superagent/feishu-watch'
+      name: dsh-superflow/feishu-watch
       disabled: true
     # The agent preset of every Executor Session (WORKER_PRESET in src/app/sessions.ts); the main Session has its own, below.
     # It is DSH's `standard` preset with only what a worker needs, and a shell whose foreground command moves to a background job

@@ -344,7 +344,7 @@ Then export the built file in `package.json` by adding `"./webhook-watch": "./li
 
 ```yaml
     - id: dsh-superagent-webhook
-      name: dsh-superagent/webhook-watch
+      name: dsh-superflow/webhook-watch
       disabled: true
 ```
 
