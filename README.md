@@ -1,6 +1,6 @@
 # dsh-superagent
 
-> 仓库：[Yven/dsh-superflow](https://github.com/Yven/dsh-superflow) · [DeepSeek Harness](https://www.deepseek.com/en/harness/)（DSH）插件组合包。
+> 仓库：[Yven/dsh-superflow](https://github.com/Yven/dsh-superflow) · npm：[@yven/dsh-superagent](https://www.npmjs.com/package/@yven/dsh-superagent) · [DeepSeek Harness](https://www.deepseek.com/en/harness/)（DSH）插件组合包。
 
 dsh-superagent 把 **飞书项目（Meegle）** 工作项转化为可执行的编码任务：符合条件的工作项进入配置节点后，插件按策略评估请求、创建工单，在独立的 DSH 会话和工作区中完成开发，并以 **GitLab Merge Request** 的形式交付结果。Web 面板展示需要人工处理的事项。
 
@@ -23,10 +23,10 @@ dsh-superagent 把 **飞书项目（Meegle）** 工作项转化为可执行的�
 
 ## 安装
 
-将已发布的插件包安装到 DSH profile：
+插件已发布到 npm（[@yven/dsh-superagent](https://www.npmjs.com/package/@yven/dsh-superagent)，当前版本 `0.1.1`），安装到 DSH profile：
 
 ```sh
-dsh plugin --profile <profile> add dsh-superagent@<version>
+dsh plugin --profile <profile> add @yven/dsh-superagent
 ```
 
 在 profile 中为插件指定状态目录（参见 [examples/profile.cordis.patch.yml](examples/profile.cordis.patch.yml)）：

@@ -1,8 +1,11 @@
 {
-  "name": "dsh-superagent",
+  "name": "@yven/dsh-superagent",
   "author": "Yven",
   "license": "MIT",
   "version": "0.1.1",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Turn Feishu Project (Meegle) work items into tickets and deliver results as GitLab merge requests, packaged as a DSH (DeepSeek Harness) bundle.",
   "repository": {
     "type": "git",
