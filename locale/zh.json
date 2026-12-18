@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Superagent",
-    "description": "监听单个 GitHub 仓库，把获授权的请求转为 Ticket，并在各自的 DSH 会话中执行。"
+    "description": "监听飞书项目（Meegle）工作项，把符合条件的任务转为 Ticket，在各自的 DSH 会话中执行，并以 GitLab Merge Request 交付。"
   }
 }

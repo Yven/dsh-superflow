@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Superagent",
-    "description": "Watch one GitHub repository, turn authorized requests into Tickets, and execute each in its own DSH Session."
+    "description": "Turn Feishu Project (Meegle) work items into Tickets, execute each in its own DSH Session, and deliver results as GitLab merge requests."
   }
 }
